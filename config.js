@@ -1,14 +1,8 @@
-// Paste your Firebase web app configuration here (Firebase Console → Project settings → Your apps).
-// Keep this file private if you add any non-public secrets. Firebase web config itself is not a password.
-export const firebaseConfig = {
-  apiKey: "AIzaSyC5Nr1GVSTbBPmE-1hFWAzE8qAcv4xfUcI",
-  authDomain: "zhv4real.firebaseapp.com",
-  projectId: "zhv4real",
-  storageBucket: "zhv4real.firebasestorage.app",
-  messagingSenderId: "970527470222",
-  appId: "1:970527470222:web:97b35e11720c6935ea8fdf"
-};
+export const APPWRITE_ENDPOINT = "https://cloud.appwrite.io/v1";
+export const APPWRITE_PROJECT_ID = "6b33dbcd0031d9e79af6";
 
-// Replace with the UID of the admin account created in Firebase Authentication.
-// The same UID must be used in firestore.rules and storage.rules.
-export const ADMIN_UID = "JeZAsUDxM8QfH6U3bn5yP0uNNA42";
+export const DATABASE_ID = "zhvspace";
+export const SONGS_TABLE_ID = "songs";
+export const MUSIC_BUCKET_ID = "music";
+
+export const ADMIN_UID = "6b33df80001329547a9f";
