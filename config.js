@@ -11,4 +11,4 @@ export const firebaseConfig = {
 
 // Replace with the UID of the admin account created in Firebase Authentication.
 // The same UID must be used in firestore.rules and storage.rules.
-export const ADMIN_UID = "PASTE_ADMIN_USER_UID_HERE";
+export const ADMIN_UID = "JeZAsUDxM8QfH6U3bn5yP0uNNA42";
