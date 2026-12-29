@@ -1,4 +1,4 @@
-export const APPWRITE_ENDPOINT = "https://cloud.appwrite.io/v1";
+export const APPWRITE_ENDPOINT = "https://nyc.cloud.appwrite.io/v1";
 export const APPWRITE_PROJECT_ID = "6b33dbcd0031d9e79af6";
 
 export const DATABASE_ID = "zhvspace";
