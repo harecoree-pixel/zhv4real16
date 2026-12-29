@@ -1,12 +1,12 @@
 // Paste your Firebase web app configuration here (Firebase Console → Project settings → Your apps).
 // Keep this file private if you add any non-public secrets. Firebase web config itself is not a password.
 export const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyC5Nr1GVSTbBPmE-1hFWAzE8qAcv4xfUcI",
+  authDomain: "zhv4real.firebaseapp.com",
+  projectId: "zhv4real",
+  storageBucket: "zhv4real.firebasestorage.app",
+  messagingSenderId: "970527470222",
+  appId: "1:970527470222:web:97b35e11720c6935ea8fdf"
 };
 
 // Replace with the UID of the admin account created in Firebase Authentication.
